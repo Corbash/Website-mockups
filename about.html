@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qui sommes-nous | Votre Plombier Compiègne</title>
+    <meta name="description" content="Artisans certifiés à Compiègne. Transparence totale et aucune arnaque.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              charcoal: '#0a0a0c',
+              surface: '#141418',
+              neon: '#ff3300',
+              borderline: '#3f3f46',
+            },
+            fontFamily: {
+              sans: ['"Space Grotesk"', 'sans-serif'],
+              mono: ['"Space Mono"', 'monospace'],
+            },
+          }
+        }
+      }
+    </script>
+
+    <!-- Custom CSS -->
+    <style>
+      * { border-radius: 0 !important; }
+      body { background-color: #0a0a0c; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
+      ::-webkit-scrollbar { width: 8px; }
+      ::-webkit-scrollbar-track { background: #0a0a0c; border-left: 1px solid #3f3f46; }
+      ::-webkit-scrollbar-thumb { background: #ff3300; }
+      .wireframe { border: 1px solid #3f3f46; }
+      .wireframe-neon { border: 1px solid #ff3300; }
+      .brutal-overlay::after { content: ''; position: absolute; inset: 0; background: rgba(10, 10, 12, 0.4); mix-blend-mode: multiply; transition: background 0.3s ease; }
+      .brutal-overlay:hover::after { background: rgba(255, 51, 0, 0.2); }
+    </style>
+
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "name": "Votre Plombier",
+      "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=2070&auto=format&fit=crop",
+      "@id": "https://votreplombiercompiegne.fr",
+      "url": "https://votreplombiercompiegne.fr",
+      "telephone": "+33606060606",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Z.I. de Compiègne",
+        "addressLocality": "Compiègne",
+        "postalCode": "60200",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 49.4179,
+        "longitude": 2.8261
+      },
+      "areaServed": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+            "@type": "GeoCoordinates",
+            "latitude": 49.4179,
+            "longitude": 2.8261
+        },
+        "geoRadius": "30000"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+
+</head>
+<body class="antialiased selection:bg-neon selection:text-white">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-50 bg-charcoal border-b border-borderline">
+        <div class="flex items-stretch h-20 w-full">
+            <!-- Logo -->
+            <div class="flex-shrink-0 border-r border-borderline flex items-center px-6 lg:px-8 bg-surface">
+                <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-white hover:text-neon transition-colors">
+                    Votre Plombier
+                </a>
+            </div>
+            <!-- Links (Desktop) -->
+            <nav class="hidden xl:flex flex-1 justify-center items-stretch">
+                <a href="index.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Accueil</a>
+                <a href="services.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos services</a>
+                <a href="about.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-neon border-b-2 border-neon transition-colors">Qui sommes-nous</a>
+                <a href="reviews.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos avis</a>
+                <a href="zones.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Zones d'intervention</a>
+                <a href="portfolio.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos Réalisations</a>
+                <a href="contact.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Contact & Devis</a>
+
+            </nav>
+            <!-- Actions -->
+            <div class="flex-shrink-0 flex items-stretch ml-auto xl:ml-0">
+                <div class="hidden md:flex items-center px-6 border-l border-borderline bg-surface">
+                    <span class="font-mono text-neon font-bold text-lg tracking-widest"><i class="fa-solid fa-phone mr-2"></i>06 06 06 06 06</span>
+                </div>
+                <a href="contact.html" class="flex items-center justify-center px-6 bg-neon text-white font-bold uppercase tracking-widest border-l border-borderline hover:bg-white hover:text-neon transition-colors">
+                    Demander un devis
+                </a>
+                <!-- Mobile Menu Toggle (Placeholder) -->
+                <button class="xl:hidden flex items-center justify-center px-6 border-l border-borderline text-white hover:text-neon">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="flex-1 flex flex-col w-full">
+
+        <!-- Page Header -->
+        <section class="border-b border-borderline bg-surface px-6 py-16 md:px-12 md:py-24">
+            <div class="max-w-4xl">
+                <div class="inline-block border border-neon text-neon font-mono text-sm px-3 py-1 mb-6 uppercase tracking-widest">
+                    Notre Engagement
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold uppercase tracking-tighter leading-none mb-6 text-white">
+                    Qui sommes-nous
+                </h1>
+                <p class="font-mono text-gray-400 max-w-2xl border-l-2 border-neon pl-4">
+                    Des artisans locaux, qualifiés et transparents. Fini les arnaques au dépannage, nous restaurons la confiance.
+                </p>
+            </div>
+        </section>
+
+        <!-- Expertise & Anti-Scam Section -->
+        <section class="flex flex-col lg:flex-row border-b border-borderline">
+            <div class="lg:w-1/2 p-8 md:p-16 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-borderline bg-charcoal">
+                <h2 class="text-3xl md:text-4xl font-bold uppercase mb-8 text-white">L'artisanat sans surprise</h2>
+                <div class="space-y-8 font-mono text-gray-400 leading-relaxed text-sm">
+                    <p>
+                        Fondée avec la volonté de proposer une alternative fiable aux réseaux de dépannage peu scrupuleux, <strong>Votre Plombier</strong> s'engage sur une transparence totale à chaque étape de notre intervention à Compiègne.
+                    </p>
+                    <p>
+                        Notre méthodologie est stricte : aucun travail n'est entamé sans un diagnostic précis et l'acceptation d'un devis clair, détaillé et sans frais cachés. Nous utilisons exclusivement du matériel professionnel reconnu pour sa durabilité (Grohe, Atlantic, De Dietrich).
+                    </p>
+                    <p>
+                        Nous sommes fiers de notre ancrage local dans l'Oise. En nous choisissant, vous faites travailler une équipe d'artisans passionnés par leur métier, continuellement formés aux dernières normes environnementales (RGE).
+                    </p>
+                </div>
+            </div>
+            <div class="lg:w-1/2 relative min-h-[500px] brutal-overlay">
+                <img src="https://plus.unsplash.com/premium_photo-1661884973994-d7625e52631a?q=80&w=871&auto=format&fit=crop" alt="Notre équipe d'artisans" class="absolute inset-0 w-full h-full object-cover grayscale">
+            </div>
+        </section>
+
+        <!-- Trust Metrics -->
+        <section class="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-borderline bg-surface border-b border-borderline">
+            <div class="p-8 flex flex-col items-center justify-center text-center">
+                <span class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tighter">15+</span>
+                <span class="font-mono text-xs uppercase tracking-widest text-neon">Années d'expérience</span>
+            </div>
+            <div class="p-8 flex flex-col items-center justify-center text-center">
+                <span class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tighter">2500</span>
+                <span class="font-mono text-xs uppercase tracking-widest text-neon">Chantiers réalisés</span>
+            </div>
+            <div class="p-8 flex flex-col items-center justify-center text-center">
+                <span class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tighter flex items-center justify-center">
+                    5.0 <i class="fa-solid fa-star text-neon text-2xl ml-2 mb-1"></i>
+                </span>
+                <span class="font-mono text-xs uppercase tracking-widest text-neon">Note Google</span>
+            </div>
+            <div class="p-8 flex flex-col items-center justify-center text-center">
+                <span class="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tighter">30km</span>
+                <span class="font-mono text-xs uppercase tracking-widest text-neon">Rayon d'action</span>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Mobile Sticky Urgence Button -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-50 border-t-2 border-borderline">
+        <a href="tel:0606060606" class="flex items-center justify-center w-full h-16 bg-neon text-white font-bold text-lg uppercase tracking-widest">
+            <i class="fa-solid fa-triangle-exclamation mr-3"></i> Urgence 24/7 - 06 06 06 06 06
+        </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-surface border-t border-borderline mt-auto pb-16 md:pb-0">
+        <div class="grid grid-cols-1 md:grid-cols-3 border-b border-borderline">
+            <!-- Address -->
+            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
+                <h3 class="text-xl font-bold uppercase mb-4 text-neon">Siège Social</h3>
+                <p class="font-mono text-sm text-gray-400">Votre Plombier Compiègne<br>Z.I. de Compiègne<br>60200 Compiègne, France<br><br>Tél : <span class="text-white">06 06 06 06 06</span></p>
+            </div>
+            <!-- Lead Capture -->
+            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
+                <h3 class="text-xl font-bold uppercase mb-4 text-white">Restons Connectés</h3>
+                <form action="#" class="flex border border-borderline w-full focus-within:border-neon transition-colors">
+                    <input type="email" placeholder="Votre email" class="bg-charcoal text-white font-mono text-sm p-3 flex-1 outline-none w-full" required>
+                    <button type="submit" class="bg-neon text-white px-4 font-bold uppercase text-sm hover:bg-white hover:text-neon transition-colors"><i class="fa-solid fa-arrow-right"></i></button>
+                </form>
+            </div>
+            <!-- Legal -->
+            <div class="p-8 flex flex-col justify-center">
+                <h3 class="text-xl font-bold uppercase mb-4 text-white">Légal</h3>
+                <ul class="font-mono text-sm space-y-2">
+                    <li><a href="mentions-legales.html" class="text-gray-400 hover:text-neon transition-colors">> Mentions Légales & RGPD</a></li>
+                    <li><span class="text-gray-500">> SIRET: 123 456 789 00012</span></li>
+                    <li><span class="text-gray-500">> Assurance RC Pro & Décennale incluse</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="p-4 text-center font-mono text-xs text-gray-500">
+            &copy; 2026 Votre Plombier. Tactile Brutalism Design.
+        </div>
+    </footer>
+
+</body>
+</html>
