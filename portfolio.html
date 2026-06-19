@@ -4,55 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nos Réalisations | Votre Plombier Compiègne</title>
-    <meta name="description" content="Galerie de nos chantiers : Salles de bains, PAC, Chauffage.">
-
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta name="description" content="Portfolio de nos travaux de plomberie et rénovation de salle de bain à Compiègne. Découvrez la qualité de nos chantiers.">
+    <!-- Fonts & Icons & Tailwind -->
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-
-    <!-- FontAwesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              charcoal: '#0a0a0c',
-              surface: '#141418',
-              neon: '#ff3300',
-              borderline: '#3f3f46',
-            },
-            fontFamily: {
-              sans: ['"Space Grotesk"', 'sans-serif'],
-              mono: ['"Space Mono"', 'monospace'],
-            },
-          }
-        }
-      }
-    </script>
-
-    <!-- Custom CSS -->
-    <style>
-      * { border-radius: 0 !important; }
-      body { background-color: #0a0a0c; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
-      ::-webkit-scrollbar { width: 8px; }
-      ::-webkit-scrollbar-track { background: #0a0a0c; border-left: 1px solid #3f3f46; }
-      ::-webkit-scrollbar-thumb { background: #ff3300; }
-      .wireframe { border: 1px solid #3f3f46; }
-      .wireframe-neon { border: 1px solid #ff3300; }
-      .brutal-overlay::after { content: ''; position: absolute; inset: 0; background: rgba(10, 10, 12, 0.4); mix-blend-mode: multiply; transition: background 0.3s ease; }
-      .brutal-overlay:hover::after { background: rgba(255, 51, 0, 0.2); }
-    </style>
-
-
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#0ea5e9', 'primary-dark': '#0284c7', emergency: '#ea580c', 'emergency-dark': '#c2410c', textMain: '#1e293b', textMuted: '#64748b', borderline: '#e2e8f0', background: '#f8fafc' }, fontFamily: { sans: ['"Space Grotesk"', 'sans-serif'], mono: ['"Space Mono"', 'monospace'], } } } }</script>
+    <link rel="stylesheet" href="style.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
+      "@type": "PlumbingService",
       "name": "Votre Plombier",
       "image": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=2070&auto=format&fit=crop",
       "@id": "https://votreplombiercompiegne.fr",
@@ -82,159 +44,132 @@
       "priceRange": "$$"
     }
     </script>
-
 </head>
-<body class="antialiased selection:bg-neon selection:text-white">
+<body class="antialiased selection:bg-primary selection:text-white bg-background text-textMain flex flex-col min-h-screen">
 
-    <!-- Sticky Navbar -->
-    <header class="sticky top-0 z-50 bg-charcoal border-b border-borderline">
-        <div class="flex items-stretch h-20 w-full">
-            <!-- Logo -->
-            <div class="flex-shrink-0 border-r border-borderline flex items-center px-6 lg:px-8 bg-surface">
-                <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-white hover:text-neon transition-colors">
-                    Votre Plombier
+    <header class="sticky top-0 z-50 bg-white shadow-sm border-b border-borderline">
+        <div class="flex items-stretch h-20 w-full max-w-7xl mx-auto">
+            <div class="flex-shrink-0 flex items-center px-6 lg:px-8">
+                <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-primary hover:text-primary-dark transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-wrench"></i> Votre Plombier
                 </a>
             </div>
-            <!-- Links (Desktop) -->
-            <nav class="hidden xl:flex flex-1 justify-center items-stretch">
-                <a href="index.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Accueil</a>
-                <a href="services.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos services</a>
-                <a href="about.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Qui sommes-nous</a>
-                <a href="reviews.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos avis</a>
-                <a href="zones.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Zones d'intervention</a>
-                <a href="portfolio.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-neon border-b-2 border-neon transition-colors">Nos Réalisations</a>
-                <a href="contact.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Contact & Devis</a>
-
+            <nav class="hidden xl:flex flex-1 justify-center items-stretch space-x-6">
+                <a href="index.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Accueil</a>
+                <a href="services.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Nos services</a>
+                <a href="about.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Qui sommes-nous</a>
+                <a href="reviews.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Nos avis</a>
+                <a href="zones.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Zones d'intervention</a>
+                <a href="portfolio.html" class="flex items-center uppercase text-sm font-bold text-primary border-b-2 border-primary transition-colors">Nos Réalisations</a>
+                <a href="contact.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Contact & Devis</a>
             </nav>
-            <!-- Actions -->
-            <div class="flex-shrink-0 flex items-stretch ml-auto xl:ml-0">
-                <div class="hidden md:flex items-center px-6 border-l border-borderline bg-surface">
-                    <span class="font-mono text-neon font-bold text-lg tracking-widest"><i class="fa-solid fa-phone mr-2"></i>06 06 06 06 06</span>
+            <div class="flex-shrink-0 flex items-center ml-auto xl:ml-0 px-4 space-x-4">
+                <div class="hidden md:flex items-center">
+                    <a href="tel:0606060606" class="font-mono text-emergency font-bold text-lg tracking-widest hover:text-emergency-dark transition-colors"><i class="fa-solid fa-phone mr-2"></i>06 06 06 06 06</a>
                 </div>
-                <a href="contact.html" class="flex items-center justify-center px-6 bg-neon text-white font-bold uppercase tracking-widest border-l border-borderline hover:bg-white hover:text-neon transition-colors">
+                <a href="contact.html" class="hidden sm:flex items-center justify-center px-6 py-2 bg-emergency text-white font-bold uppercase tracking-widest rounded-lg hover:bg-emergency-dark transition-colors shadow-md">
                     Demander un devis
                 </a>
-                <!-- Mobile Menu Toggle (Placeholder) -->
-                <button class="xl:hidden flex items-center justify-center px-6 border-l border-borderline text-white hover:text-neon">
-                    <i class="fa-solid fa-bars text-2xl"></i>
-                </button>
             </div>
         </div>
     </header>
 
-
-    <main class="flex-1 flex flex-col w-full">
-
-        <!-- Page Header -->
-        <section class="border-b border-borderline bg-surface px-6 py-16 md:px-12 md:py-24">
-            <div class="max-w-4xl">
-                <div class="inline-block border border-neon text-neon font-mono text-sm px-3 py-1 mb-6 uppercase tracking-widest">
-                    Travaux & Chantiers
-                </div>
-                <h1 class="text-5xl md:text-7xl font-bold uppercase tracking-tighter leading-none mb-6 text-white">
-                    Nos Réalisations
-                </h1>
-                <p class="font-mono text-gray-400 max-w-2xl border-l-2 border-neon pl-4">
-                    Parcourez une sélection de nos interventions récentes : rénovations de salles de bains, installations de systèmes de chauffage et créations de réseaux sur-mesure.
-                </p>
+    <main class="flex-1 w-full">
+         <section class="bg-primary text-white py-20 px-6">
+            <div class="max-w-7xl mx-auto text-center">
+                <h1 class="text-4xl md:text-6xl font-bold uppercase mb-6">Nos Réalisations</h1>
+                <p class="text-lg opacity-90 max-w-2xl mx-auto">Parcourez nos derniers chantiers. De la rénovation complète de salle de bain aux installations techniques complexes, la qualité de nos finitions parle d'elle-même.</p>
             </div>
         </section>
 
-        <!-- Portfolio Grid -->
-        <section class="grid grid-cols-1 md:grid-cols-2 border-b border-borderline bg-charcoal">
+        <section class="py-20 px-6 max-w-7xl mx-auto">
 
-            <!-- Salle de bain -->
-            <div class="relative h-96 group border-b md:border-b-0 md:border-r border-borderline overflow-hidden cursor-crosshair">
-                <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop" alt="Rénovation Salle de Bain" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105">
-                <div class="absolute inset-0 bg-charcoal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 border border-transparent group-hover:border-neon">
-                    <h3 class="text-2xl font-bold uppercase text-white mb-2">Rénovation Complète</h3>
-                    <p class="font-mono text-sm text-neon uppercase tracking-widest mb-4">Salle de bains • Compiègne</p>
-                    <p class="font-mono text-gray-300 text-sm">Dépose totale, création douche à l'italienne, pose faïence et installation meuble double vasque.</p>
+             <!-- Filter (Visual only for mockup) -->
+             <div class="flex justify-center flex-wrap gap-4 mb-12">
+                 <button class="bg-primary text-white px-6 py-2 rounded-full font-bold text-sm shadow-md">Tous</button>
+                 <button class="bg-white text-textMain border border-borderline px-6 py-2 rounded-full font-bold text-sm hover:bg-slate-50 transition-colors shadow-sm">Salles de bain</button>
+                 <button class="bg-white text-textMain border border-borderline px-6 py-2 rounded-full font-bold text-sm hover:bg-slate-50 transition-colors shadow-sm">Chauffage & PAC</button>
+                 <button class="bg-white text-textMain border border-borderline px-6 py-2 rounded-full font-bold text-sm hover:bg-slate-50 transition-colors shadow-sm">Réseaux Plomberie</button>
+             </div>
+
+             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Gallery Item 1 -->
+                 <div class="group relative overflow-hidden rounded-2xl shadow-lg h-[300px] cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Rénovation Salle de bain Compiègne">
+                    <div class="absolute inset-0 bg-slate-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <h3 class="text-white font-bold text-xl mb-1">Rénovation Complète</h3>
+                            <p class="text-primary font-mono text-sm">Salle de bain • Compiègne</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <!-- Réseau Cuivre -->
-            <div class="relative h-96 group border-b border-borderline overflow-hidden cursor-crosshair">
-                <img src="https://images.unsplash.com/photo-1542013936693-884638332954?q=80&w=2070&auto=format&fit=crop" alt="Réseau Cuivre" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105">
-                <div class="absolute inset-0 bg-charcoal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 border border-transparent group-hover:border-neon">
-                    <h3 class="text-2xl font-bold uppercase text-white mb-2">Création Réseau Cuivre</h3>
-                    <p class="font-mono text-sm text-neon uppercase tracking-widest mb-4">Plomberie • Margny-lès-Compiègne</p>
-                    <p class="font-mono text-gray-300 text-sm">Cintrage et soudure cuivre pour alimentation générale d'une maison individuelle neuve.</p>
+                <!-- Gallery Item 2 -->
+                 <div class="group relative overflow-hidden rounded-2xl shadow-lg h-[300px] cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1542013936693-884638332954?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Réseau Cuivre Apparent">
+                    <div class="absolute inset-0 bg-slate-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <h3 class="text-white font-bold text-xl mb-1">Création Réseau Cuivre</h3>
+                            <p class="text-primary font-mono text-sm">Plomberie • Margny-lès-Compiègne</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <!-- Installation PAC -->
-            <div class="relative h-96 group border-b md:border-b-0 md:border-r border-borderline overflow-hidden cursor-crosshair">
-                <img src="https://plus.unsplash.com/premium_photo-1679943423706-570c6462f9a4?q=80&w=405&auto=format&fit=crop" alt="Installation PAC" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105">
-                <div class="absolute inset-0 bg-charcoal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 border border-transparent group-hover:border-neon">
-                    <h3 class="text-2xl font-bold uppercase text-white mb-2">Installation PAC Air/Eau</h3>
-                    <p class="font-mono text-sm text-neon uppercase tracking-widest mb-4">Chauffage • Venette</p>
-                    <p class="font-mono text-gray-300 text-sm">Remplacement chaudière fioul par Pompe à Chaleur haute performance, dossier MaPrimeRénov'.</p>
+                <!-- Gallery Item 3 -->
+                 <div class="group relative overflow-hidden rounded-2xl shadow-lg h-[300px] cursor-pointer">
+                    <img src="https://plus.unsplash.com/premium_photo-1679943423706-570c6462f9a4?q=80&w=405&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Installation PAC">
+                    <div class="absolute inset-0 bg-slate-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <h3 class="text-white font-bold text-xl mb-1">Installation PAC Air/Eau</h3>
+                            <p class="text-primary font-mono text-sm">Chauffage • Venette</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <!-- Pose Sanitaire -->
-            <div class="relative h-96 group border-b border-borderline overflow-hidden cursor-crosshair">
-                <img src="https://plus.unsplash.com/premium_photo-1750594940879-d2904faafce8?q=80&w=870&auto=format&fit=crop" alt="Pose Sanitaire" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105">
-                <div class="absolute inset-0 bg-charcoal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 border border-transparent group-hover:border-neon">
-                    <h3 class="text-2xl font-bold uppercase text-white mb-2">Pose Baignoire Îlot</h3>
-                    <p class="font-mono text-sm text-neon uppercase tracking-widest mb-4">Sanitaire • Jaux</p>
-                    <p class="font-mono text-gray-300 text-sm">Installation haut de gamme, robinetterie sur pied encastrée dans le sol.</p>
+                <!-- Gallery Item 4 -->
+                 <div class="group relative overflow-hidden rounded-2xl shadow-lg h-[300px] cursor-pointer">
+                    <img src="https://plus.unsplash.com/premium_photo-1750594940879-d2904faafce8?q=80&w=870&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Pose Sanitaire Design">
+                    <div class="absolute inset-0 bg-slate-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <h3 class="text-white font-bold text-xl mb-1">Pose Sanitaire Suspendu</h3>
+                            <p class="text-primary font-mono text-sm">Salle de bain • Choisy-au-Bac</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <!-- Chauffe-eau / Chaudière -->
-            <div class="relative h-96 group md:col-span-2 overflow-hidden cursor-crosshair">
-                <img src="https://plus.unsplash.com/premium_photo-1661301068444-8ac48208d017?w=600&auto=format&fit=crop&q=60" alt="Chauffe-eau" class="absolute inset-0 w-full h-full object-cover grayscale transition-transform duration-700 group-hover:scale-105">
-                <div class="absolute inset-0 bg-charcoal/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 border border-transparent group-hover:border-neon">
-                    <h3 class="text-2xl font-bold uppercase text-white mb-2">Ballon Thermodynamique</h3>
-                    <p class="font-mono text-sm text-neon uppercase tracking-widest mb-4">Énergie • Pierrefonds</p>
-                    <p class="font-mono text-gray-300 text-sm max-w-2xl">Mise en place d'un chauffe-eau thermodynamique 250L sur air ambiant, permettant 70% d'économies d'énergie sur la production d'eau chaude sanitaire.</p>
+                <!-- Gallery Item 5 -->
+                 <div class="group relative overflow-hidden rounded-2xl shadow-lg h-[300px] cursor-pointer">
+                    <img src="https://plus.unsplash.com/premium_photo-1661301068444-8ac48208d017?w=600&auto=format&fit=crop&q=60" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Chauffe-eau">
+                    <div class="absolute inset-0 bg-slate-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <div class="translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <h3 class="text-white font-bold text-xl mb-1">Remplacement Chauffe-eau</h3>
+                            <p class="text-primary font-mono text-sm">Dépannage • Jaux</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
+                 <!-- Call to action block in grid -->
+                 <div class="bg-primary rounded-2xl shadow-lg h-[300px] flex flex-col items-center justify-center text-center p-8 text-white border border-primary-dark">
+                     <i class="fa-solid fa-camera-retro text-4xl mb-4 opacity-80"></i>
+                     <h3 class="font-bold text-2xl mb-2">Votre projet ici ?</h3>
+                     <p class="text-sm opacity-90 mb-6">Demandez-nous un devis pour la réalisation de vos travaux.</p>
+                     <a href="contact.html" class="bg-white text-primary font-bold px-6 py-2 rounded-lg hover:bg-slate-100 transition-colors shadow-sm">Contactez-nous</a>
+                 </div>
+
+             </div>
         </section>
-
     </main>
 
-
-    <!-- Mobile Sticky Urgence Button -->
-    <div class="md:hidden fixed bottom-0 left-0 w-full z-50 border-t-2 border-borderline">
-        <a href="tel:0606060606" class="flex items-center justify-center w-full h-16 bg-neon text-white font-bold text-lg uppercase tracking-widest">
-            <i class="fa-solid fa-triangle-exclamation mr-3"></i> Urgence 24/7 - 06 06 06 06 06
+    <!-- Mobile Sticky CTA & Footer -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-50">
+        <a href="tel:0606060606" class="flex items-center justify-center w-full h-16 bg-emergency text-white font-bold text-lg uppercase tracking-widest shadow-[0_-4px_10px_rgba(0,0,0,0.1)]">
+            <i class="fa-solid fa-triangle-exclamation mr-3 animate-pulse"></i> Urgence 24/7 - 06 06 06 06 06
         </a>
     </div>
-
-    <!-- Footer -->
-    <footer class="bg-surface border-t border-borderline mt-auto pb-16 md:pb-0">
-        <div class="grid grid-cols-1 md:grid-cols-3 border-b border-borderline">
-            <!-- Address -->
-            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-neon">Siège Social</h3>
-                <p class="font-mono text-sm text-gray-400">Votre Plombier Compiègne<br>Z.I. de Compiègne<br>60200 Compiègne, France<br><br>Tél : <span class="text-white">06 06 06 06 06</span></p>
-            </div>
-            <!-- Lead Capture -->
-            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-white">Restons Connectés</h3>
-                <form action="#" class="flex border border-borderline w-full focus-within:border-neon transition-colors">
-                    <input type="email" placeholder="Votre email" class="bg-charcoal text-white font-mono text-sm p-3 flex-1 outline-none w-full" required>
-                    <button type="submit" class="bg-neon text-white px-4 font-bold uppercase text-sm hover:bg-white hover:text-neon transition-colors"><i class="fa-solid fa-arrow-right"></i></button>
-                </form>
-            </div>
-            <!-- Legal -->
-            <div class="p-8 flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-white">Légal</h3>
-                <ul class="font-mono text-sm space-y-2">
-                    <li><a href="mentions-legales.html" class="text-gray-400 hover:text-neon transition-colors">> Mentions Légales & RGPD</a></li>
-                    <li><span class="text-gray-500">> SIRET: 123 456 789 00012</span></li>
-                    <li><span class="text-gray-500">> Assurance RC Pro & Décennale incluse</span></li>
-                </ul>
-            </div>
-        </div>
-        <div class="p-4 text-center font-mono text-xs text-gray-500">
-            &copy; 2026 Votre Plombier. Tactile Brutalism Design.
+    <footer class="bg-slate-900 text-slate-300 py-12 pb-24 md:pb-12 mt-auto border-t-4 border-primary">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p>&copy; 2026 Votre Plombier Compiègne. <a href="mentions-legales.html" class="underline hover:text-primary">Mentions Légales</a></p>
         </div>
     </footer>
-
 </body>
 </html>

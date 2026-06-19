@@ -1,0 +1,60 @@
+/* Base resets and defaults */
+
+body {
+    background-color: #f8fafc; /* Tailwind slate-50 - very light gray */
+    color: #1e293b; /* Tailwind slate-800 - dark text for readability */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9; /* slate-100 */
+}
+::-webkit-scrollbar-thumb {
+    background: #0ea5e9; /* Sky blue */
+    border-radius: 8px;
+}
+
+/* Custom Utility Classes */
+.friendly-overlay::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.1);
+    transition: background 0.3s ease;
+}
+
+/* Infinite Auto-Scrolling Carousel (for reviews) */
+.marquee-container {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    width: 100%;
+}
+
+.marquee-content {
+    display: inline-flex;
+    animation: marquee 30s linear infinite;
+    gap: 2rem;
+}
+
+.marquee-content:hover {
+    animation-play-state: paused;
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Ensuring form elements have consistent focus rings */
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #0ea5e9; /* Sky blue focus ring */
+}
