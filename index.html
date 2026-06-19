@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accueil | Votre Plombier Compiègne</title>
-    <meta name="description" content="Intervention rapide urgence plomberie Compiègne et 30km. Devis gratuit.">
+    <meta name="description" content="Intervention rapide urgence plomberie Compiègne et 30km. Devis gratuit. Rénovation complète de salle de bain.">
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,10 +21,15 @@
         theme: {
           extend: {
             colors: {
-              charcoal: '#0a0a0c',
-              surface: '#141418',
-              neon: '#ff3300',
-              borderline: '#3f3f46',
+              primary: '#0ea5e9', // Sky Blue
+              'primary-dark': '#0284c7',
+              emergency: '#ea580c', // Orange/Red
+              'emergency-dark': '#c2410c',
+              surface: '#ffffff',
+              background: '#f8fafc',
+              textMain: '#1e293b',
+              textMuted: '#64748b',
+              borderline: '#e2e8f0',
             },
             fontFamily: {
               sans: ['"Space Grotesk"', 'sans-serif'],
@@ -36,18 +41,7 @@
     </script>
 
     <!-- Custom CSS -->
-    <style>
-      * { border-radius: 0 !important; }
-      body { background-color: #0a0a0c; color: #ffffff; display: flex; flex-direction: column; min-height: 100vh; overflow-x: hidden; }
-      ::-webkit-scrollbar { width: 8px; }
-      ::-webkit-scrollbar-track { background: #0a0a0c; border-left: 1px solid #3f3f46; }
-      ::-webkit-scrollbar-thumb { background: #ff3300; }
-      .wireframe { border: 1px solid #3f3f46; }
-      .wireframe-neon { border: 1px solid #ff3300; }
-      .brutal-overlay::after { content: ''; position: absolute; inset: 0; background: rgba(10, 10, 12, 0.4); mix-blend-mode: multiply; transition: background 0.3s ease; }
-      .brutal-overlay:hover::after { background: rgba(255, 51, 0, 0.2); }
-    </style>
-
+    <link rel="stylesheet" href="style.css">
 
     <script type="application/ld+json">
     {
@@ -84,38 +78,37 @@
     </script>
 
 </head>
-<body class="antialiased selection:bg-neon selection:text-white">
+<body class="antialiased selection:bg-primary selection:text-white bg-background text-textMain">
 
     <!-- Sticky Navbar -->
-    <header class="sticky top-0 z-50 bg-charcoal border-b border-borderline">
-        <div class="flex items-stretch h-20 w-full">
+    <header class="sticky top-0 z-50 bg-white shadow-sm border-b border-borderline">
+        <div class="flex items-stretch h-20 w-full max-w-7xl mx-auto">
             <!-- Logo -->
-            <div class="flex-shrink-0 border-r border-borderline flex items-center px-6 lg:px-8 bg-surface">
-                <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-white hover:text-neon transition-colors">
-                    Votre Plombier
+            <div class="flex-shrink-0 flex items-center px-6 lg:px-8">
+                <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-primary hover:text-primary-dark transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-wrench"></i> Votre Plombier
                 </a>
             </div>
             <!-- Links (Desktop) -->
-            <nav class="hidden xl:flex flex-1 justify-center items-stretch">
-                <a href="index.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-neon border-b-2 border-neon transition-colors">Accueil</a>
-                <a href="services.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos services</a>
-                <a href="about.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Qui sommes-nous</a>
-                <a href="reviews.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos avis</a>
-                <a href="zones.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Zones d'intervention</a>
-                <a href="portfolio.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Nos Réalisations</a>
-                <a href="contact.html" class="flex items-center px-4 uppercase text-sm font-bold tracking-widest border-r border-borderline text-white hover:text-neon transition-colors">Contact & Devis</a>
-
+            <nav class="hidden xl:flex flex-1 justify-center items-stretch space-x-6">
+                <a href="index.html" class="flex items-center uppercase text-sm font-bold text-primary border-b-2 border-primary transition-colors">Accueil</a>
+                <a href="services.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Nos services</a>
+                <a href="about.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Qui sommes-nous</a>
+                <a href="reviews.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Nos avis</a>
+                <a href="zones.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Zones d'intervention</a>
+                <a href="portfolio.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Nos Réalisations</a>
+                <a href="contact.html" class="flex items-center uppercase text-sm font-bold text-textMain hover:text-primary transition-colors">Contact & Devis</a>
             </nav>
             <!-- Actions -->
-            <div class="flex-shrink-0 flex items-stretch ml-auto xl:ml-0">
-                <div class="hidden md:flex items-center px-6 border-l border-borderline bg-surface">
-                    <span class="font-mono text-neon font-bold text-lg tracking-widest"><i class="fa-solid fa-phone mr-2"></i>06 06 06 06 06</span>
+            <div class="flex-shrink-0 flex items-center ml-auto xl:ml-0 px-4 space-x-4">
+                <div class="hidden md:flex items-center">
+                    <a href="tel:0606060606" class="font-mono text-emergency font-bold text-lg tracking-widest hover:text-emergency-dark transition-colors"><i class="fa-solid fa-phone mr-2"></i>06 06 06 06 06</a>
                 </div>
-                <a href="contact.html" class="flex items-center justify-center px-6 bg-neon text-white font-bold uppercase tracking-widest border-l border-borderline hover:bg-white hover:text-neon transition-colors">
+                <a href="contact.html" class="hidden sm:flex items-center justify-center px-6 py-2 bg-emergency text-white font-bold uppercase tracking-widest rounded-lg hover:bg-emergency-dark transition-colors shadow-md">
                     Demander un devis
                 </a>
-                <!-- Mobile Menu Toggle (Placeholder) -->
-                <button class="xl:hidden flex items-center justify-center px-6 border-l border-borderline text-white hover:text-neon">
+                <!-- Mobile Menu Toggle -->
+                <button class="xl:hidden flex items-center justify-center text-textMain hover:text-primary">
                     <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
@@ -126,219 +119,544 @@
     <main class="flex-1 flex flex-col w-full">
 
         <!-- Hero Section -->
-        <section class="relative min-h-[85vh] flex items-center border-b border-borderline overflow-hidden">
+        <section class="relative min-h-[85vh] flex items-center overflow-hidden bg-slate-900">
             <!-- Background Image -->
-            <div class="absolute inset-0 z-0 brutal-overlay">
-                <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=2070&auto=format&fit=crop" alt="Urgence Plomberie Compiègne" class="w-full h-full object-cover grayscale opacity-70">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=2070&auto=format&fit=crop" alt="Urgence Plomberie Compiègne" class="w-full h-full object-cover opacity-40 mix-blend-overlay">
             </div>
 
-            <div class="relative z-10 w-full px-6 lg:px-12 flex flex-col lg:flex-row items-stretch">
+            <div class="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-8 py-12 flex flex-col lg:flex-row items-center gap-12">
                 <!-- Headline block -->
-                <div class="flex-1 bg-surface/90 backdrop-blur-sm border border-borderline p-8 md:p-12 xl:p-16 flex flex-col justify-center">
-                    <div class="inline-block border border-neon text-neon font-mono text-sm px-3 py-1 mb-6 uppercase tracking-widest self-start">
+                <div class="flex-1 text-white">
+                    <div class="inline-block bg-primary/20 text-primary-light font-mono text-sm px-4 py-2 mb-6 uppercase tracking-widest rounded-full border border-primary/30 shadow-sm backdrop-blur-sm">
                         Intervention Rapide - Compiègne & 30km
                     </div>
-                    <h1 class="text-5xl md:text-7xl xl:text-8xl font-bold uppercase tracking-tighter leading-none mb-8 text-white">
-                        Urgence<br>
-                        <span class="text-transparent" style="-webkit-text-stroke: 1px #ffffff;">Plomberie</span><br>
-                        24/7
+                    <h1 class="text-5xl md:text-7xl font-bold uppercase tracking-tighter leading-tight mb-6">
+                        Votre Artisan Plombier de Confiance
                     </h1>
-                    <p class="font-mono text-gray-300 max-w-lg mb-10 border-l border-borderline pl-4">
-                        Artisans qualifiés pour dépannage, rénovation et installation. Zéro surprise, devis 100% transparent avant intervention.
+                    <p class="text-lg text-slate-200 max-w-xl mb-10 leading-relaxed">
+                        Des artisans qualifiés pour vos dépannages, rénovations de salle de bain et installations thermiques. Un service honnête, transparent et de qualité.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="tel:0606060606" class="bg-neon text-white px-8 py-4 font-bold uppercase tracking-widest text-lg flex items-center justify-center hover:bg-white hover:text-neon transition-colors border border-neon">
+                        <a href="tel:0606060606" class="bg-emergency text-white px-8 py-4 font-bold uppercase tracking-widest text-lg flex items-center justify-center rounded-xl hover:bg-emergency-dark transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
                             <i class="fa-solid fa-phone mr-3"></i> Appeler 06 06 06 06 06
                         </a>
-                        <a href="contact.html" class="bg-transparent text-white px-8 py-4 font-bold uppercase tracking-widest text-lg flex items-center justify-center border border-borderline hover:border-white transition-colors">
+                        <a href="contact.html" class="bg-white text-textMain px-8 py-4 font-bold uppercase tracking-widest text-lg flex items-center justify-center rounded-xl hover:bg-gray-50 transition-all shadow-lg hover:shadow-xl hover:-translate-y-1">
                             Demander un devis
                         </a>
                     </div>
                 </div>
 
-                <!-- Quick Services Block -->
-                <div class="w-full lg:w-1/3 flex flex-col border-t lg:border-t-0 lg:border-l border-borderline">
-                    <div class="flex-1 bg-charcoal/90 backdrop-blur-sm border-b border-borderline p-8 flex flex-col justify-center hover:bg-surface transition-colors cursor-pointer" onclick="window.location.href='services.html'">
-                        <h3 class="text-2xl font-bold uppercase text-white mb-2"><i class="fa-solid fa-droplet text-neon mr-3"></i> Fuite d'eau</h3>
-                        <p class="font-mono text-sm text-gray-400">Recherche et réparation express</p>
-                    </div>
-                    <div class="flex-1 bg-charcoal/90 backdrop-blur-sm border-b border-borderline p-8 flex flex-col justify-center hover:bg-surface transition-colors cursor-pointer" onclick="window.location.href='services.html'">
-                        <h3 class="text-2xl font-bold uppercase text-white mb-2"><i class="fa-solid fa-fire text-neon mr-3"></i> Chauffage</h3>
-                        <p class="font-mono text-sm text-gray-400">Dépannage chaudière & PAC</p>
-                    </div>
-                    <div class="flex-1 bg-charcoal/90 backdrop-blur-sm p-8 flex flex-col justify-center hover:bg-surface transition-colors cursor-pointer" onclick="window.location.href='services.html'">
-                        <h3 class="text-2xl font-bold uppercase text-white mb-2"><i class="fa-solid fa-toilet text-neon mr-3"></i> Débouchage</h3>
-                        <p class="font-mono text-sm text-gray-400">Canalisations et sanitaires</p>
+                <!-- Floating Card -->
+                <div class="w-full lg:w-1/3 bg-white rounded-2xl shadow-2xl p-8 border border-borderline">
+                    <h3 class="text-2xl font-bold uppercase text-textMain mb-6 text-center border-b border-borderline pb-4">Nos Interventions</h3>
+                    <div class="space-y-4">
+                         <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-lg transition-colors cursor-pointer" onclick="window.location.href='services.html'">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary"><i class="fa-solid fa-droplet text-xl w-6 text-center"></i></div>
+                            <div>
+                                <h4 class="font-bold text-textMain">Fuite d'eau</h4>
+                                <p class="text-sm text-textMuted font-mono">Recherche et réparation express</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-lg transition-colors cursor-pointer" onclick="window.location.href='services.html'">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary"><i class="fa-solid fa-fire text-xl w-6 text-center"></i></div>
+                            <div>
+                                <h4 class="font-bold text-textMain">Chauffage</h4>
+                                <p class="text-sm text-textMuted font-mono">Dépannage chaudière & PAC</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 p-3 hover:bg-slate-50 rounded-lg transition-colors cursor-pointer" onclick="window.location.href='services.html'">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary"><i class="fa-solid fa-bath text-xl w-6 text-center"></i></div>
+                            <div>
+                                <h4 class="font-bold text-textMain">Rénovation</h4>
+                                <p class="text-sm text-textMuted font-mono">Salle de bain clé en main</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- Trust & Certifications Banner -->
-        <section class="border-b border-borderline bg-charcoal">
-            <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-y md:divide-y-0 divide-borderline">
-                <div class="p-6 flex flex-col items-center justify-center text-center">
-                    <i class="fa-solid fa-stopwatch text-neon text-3xl mb-3"></i>
-                    <span class="font-mono text-xs uppercase tracking-widest text-white">Intervention 30 min</span>
+        <section class="bg-white border-b border-borderline py-8">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="flex flex-col items-center">
+                        <i class="fa-solid fa-stopwatch text-primary text-3xl mb-3"></i>
+                        <span class="font-mono text-sm font-bold text-textMain">Intervention Rapide</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fa-solid fa-shield-halved text-primary text-3xl mb-3"></i>
+                        <span class="font-mono text-sm font-bold text-textMain">Garantie Décennale</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fa-solid fa-file-invoice text-primary text-3xl mb-3"></i>
+                        <span class="font-mono text-sm font-bold text-textMain">Devis Gratuit</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <i class="fa-solid fa-tags text-primary text-3xl mb-3"></i>
+                        <span class="font-mono text-sm font-bold text-textMain">Transparence Prix</span>
+                    </div>
                 </div>
-                <div class="p-6 flex flex-col items-center justify-center text-center">
-                    <i class="fa-solid fa-shield-halved text-neon text-3xl mb-3"></i>
-                    <span class="font-mono text-xs uppercase tracking-widest text-white">Garantie Décennale</span>
+                <!-- Certifications -->
+                <div class="mt-8 flex justify-center flex-wrap gap-4">
+                    <span class="bg-slate-100 text-slate-700 font-mono text-xs px-3 py-1 rounded-full border border-slate-200 flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Certifié RGE</span>
+                    <span class="bg-slate-100 text-slate-700 font-mono text-xs px-3 py-1 rounded-full border border-slate-200 flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Qualibat</span>
+                    <span class="bg-slate-100 text-slate-700 font-mono text-xs px-3 py-1 rounded-full border border-slate-200 flex items-center gap-2"><i class="fa-solid fa-check text-green-500"></i> Fluides Frigorigènes</span>
                 </div>
-                <div class="p-6 flex flex-col items-center justify-center text-center">
-                    <i class="fa-solid fa-file-invoice text-neon text-3xl mb-3"></i>
-                    <span class="font-mono text-xs uppercase tracking-widest text-white">Devis Gratuit</span>
-                </div>
-                <div class="p-6 flex flex-col items-center justify-center text-center">
-                    <i class="fa-solid fa-tags text-neon text-3xl mb-3"></i>
-                    <span class="font-mono text-xs uppercase tracking-widest text-white">Transparence Prix</span>
-                </div>
-            </div>
-            <!-- Certifications -->
-            <div class="border-t border-borderline p-3 flex justify-center space-x-6 overflow-x-auto bg-surface">
-                <span class="font-mono text-xs text-gray-500 border border-gray-700 px-2 py-1">[ CERTIFIÉ RGE ]</span>
-                <span class="font-mono text-xs text-gray-500 border border-gray-700 px-2 py-1">[ QUALIBAT ]</span>
-                <span class="font-mono text-xs text-gray-500 border border-gray-700 px-2 py-1">[ FLUIDES FRIGORIGÈNES ]</span>
             </div>
         </section>
 
-        <!-- Brief About / SEO Section -->
-        <section class="grid grid-cols-1 md:grid-cols-2 border-b border-borderline bg-charcoal">
-            <div class="p-8 md:p-16 flex flex-col justify-center border-b md:border-b-0 md:border-r border-borderline">
-                <h2 class="text-4xl md:text-5xl font-bold uppercase mb-6 text-white tracking-tighter">Votre Artisan à Compiègne</h2>
-                <p class="font-mono text-gray-400 mb-8 leading-relaxed">
-                    Face aux urgences, vous avez besoin de professionnels réactifs et honnêtes. Nous intervenons sur Compiègne et dans un rayon de 30km pour tous vos travaux de plomberie, chauffage et climatisation. Zéro arnaque, des tarifs clairs annoncés avant chaque intervention.
-                </p>
-                <a href="about.html" class="self-start border border-neon text-neon px-6 py-3 font-mono text-sm uppercase hover:bg-neon hover:text-white transition-colors">
-                    Découvrir notre équipe >
-                </a>
-            </div>
-            <div class="relative min-h-[400px] brutal-overlay">
-                <img src="https://plus.unsplash.com/premium_photo-1661884973994-d7625e52631a?q=80&w=871&auto=format&fit=crop" alt="Artisan Plombier" class="absolute inset-0 w-full h-full object-cover grayscale">
-            </div>
-        </section>
-
-        <!-- Preview: Services -->
-        <section class="border-b border-borderline bg-surface">
-            <div class="p-8 md:p-12 border-b border-borderline flex justify-between items-center">
-                <h2 class="text-3xl font-bold uppercase text-white">Nos Expertises</h2>
-                <a href="services.html" class="hidden md:inline-block border border-neon text-neon px-6 py-2 font-mono text-sm uppercase hover:bg-neon hover:text-white transition-colors">
-                    Voir tout >
-                </a>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-borderline bg-charcoal">
-                <div class="p-8 hover:bg-surface transition-colors cursor-pointer group" onclick="window.location.href='services.html'">
-                    <i class="fa-solid fa-droplet text-4xl text-neon mb-6"></i>
-                    <h3 class="text-xl font-bold uppercase text-white mb-2">Plomberie Générale</h3>
-                    <p class="font-mono text-sm text-gray-400 mb-6">Installation, modification et mise aux normes de vos réseaux d'eau.</p>
-                    <span class="text-neon font-mono text-xs uppercase tracking-widest font-bold group-hover:underline">> Découvrir</span>
+        <!-- Qui Sommes-Nous Section -->
+        <section class="py-20 bg-background">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative rounded-2xl overflow-hidden shadow-xl aspect-square md:aspect-auto h-full min-h-[400px]">
+                    <img src="https://plus.unsplash.com/premium_photo-1661884973994-d7625e52631a?q=80&w=871&auto=format&fit=crop" alt="Artisan Plombier Professionnel" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute bottom-6 left-6 bg-white p-4 rounded-xl shadow-lg flex items-center gap-4">
+                        <div class="bg-yellow-100 text-yellow-500 p-3 rounded-full text-xl"><i class="fa-solid fa-star"></i></div>
+                        <div>
+                            <p class="font-bold text-textMain">Artisan Qualifié</p>
+                            <p class="text-sm font-mono text-textMuted">15+ années d'expérience</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="p-8 hover:bg-surface transition-colors cursor-pointer group" onclick="window.location.href='services.html'">
-                    <i class="fa-solid fa-fire text-4xl text-neon mb-6"></i>
-                    <h3 class="text-xl font-bold uppercase text-white mb-2">Chauffage</h3>
-                    <p class="font-mono text-sm text-gray-400 mb-6">Entretien, dépannage et remplacement de chaudières gaz/fioul.</p>
-                    <span class="text-neon font-mono text-xs uppercase tracking-widest font-bold group-hover:underline">> Découvrir</span>
-                </div>
-                <div class="p-8 hover:bg-surface transition-colors cursor-pointer group" onclick="window.location.href='services.html'">
-                    <i class="fa-solid fa-snowflake text-4xl text-neon mb-6"></i>
-                    <h3 class="text-xl font-bold uppercase text-white mb-2">Climatisation & PAC</h3>
-                    <p class="font-mono text-sm text-gray-400 mb-6">Pompes à chaleur air/air et air/eau. Bilan thermique complet.</p>
-                    <span class="text-neon font-mono text-xs uppercase tracking-widest font-bold group-hover:underline">> Découvrir</span>
-                </div>
-            </div>
-            <div class="p-6 text-center md:hidden border-t border-borderline">
-                <a href="services.html" class="inline-block border border-neon text-neon px-6 py-3 font-mono text-sm uppercase hover:bg-neon hover:text-white transition-colors w-full">
-                    Tous nos services >
-                </a>
-            </div>
-        </section>
-
-        <!-- Preview: Portfolio -->
-        <section class="border-b border-borderline bg-charcoal">
-            <div class="grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-borderline">
-                <div class="p-8 md:p-16 flex flex-col justify-center">
-                    <h2 class="text-4xl font-bold uppercase mb-6 text-white tracking-tighter">Nos Réalisations</h2>
-                    <p class="font-mono text-gray-400 mb-8 leading-relaxed">
-                        Découvrez la qualité de notre travail à travers nos derniers chantiers de rénovation de salles de bains et d'installations thermiques à Compiègne.
+                <div>
+                    <h2 class="text-4xl font-bold uppercase mb-6 text-textMain">Votre Artisan de Confiance à Compiègne</h2>
+                    <p class="text-textMuted mb-6 leading-relaxed text-lg">
+                        Face aux urgences ou pour vos grands projets de rénovation, vous avez besoin de professionnels réactifs et honnêtes. Nous intervenons sur Compiègne et dans un rayon de 30km pour tous vos travaux de plomberie, chauffage et climatisation.
                     </p>
-                    <a href="portfolio.html" class="self-start border border-neon text-neon px-6 py-3 font-mono text-sm uppercase hover:bg-neon hover:text-white transition-colors">
-                        Voir la galerie >
+                    <p class="text-textMuted mb-8 leading-relaxed">
+                        Notre engagement : un travail soigné, des matériaux de qualité, et aucune mauvaise surprise. Les tarifs sont clairs et annoncés avant chaque intervention.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-textMain"><i class="fa-solid fa-circle-check text-primary"></i> Équipe d'experts certifiés</li>
+                        <li class="flex items-center gap-3 text-textMain"><i class="fa-solid fa-circle-check text-primary"></i> Intervention propre et sécurisée</li>
+                        <li class="flex items-center gap-3 text-textMain"><i class="fa-solid fa-circle-check text-primary"></i> Service après-vente réactif</li>
+                    </ul>
+                    <a href="about.html" class="inline-flex items-center justify-center bg-primary text-white px-6 py-3 font-bold rounded-lg hover:bg-primary-dark transition-colors shadow-md">
+                        Découvrir notre équipe <i class="fa-solid fa-arrow-right ml-2"></i>
                     </a>
                 </div>
-                <div class="grid grid-cols-2 grid-rows-2">
-                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover grayscale border-b border-r border-borderline" alt="Preview Salle de Bain">
-                    <img src="https://plus.unsplash.com/premium_photo-1679943423706-570c6462f9a4?q=80&w=405&auto=format&fit=crop" class="w-full h-full object-cover grayscale border-b border-borderline" alt="Preview PAC">
-                    <img src="https://plus.unsplash.com/premium_photo-1750594940879-d2904faafce8?q=80&w=400&auto=format&fit=crop" class="w-full h-full object-cover grayscale border-r border-borderline" alt="Preview Sanitaire">
-                    <div class="bg-surface flex items-center justify-center p-4 cursor-pointer hover:bg-charcoal transition-colors" onclick="window.location.href='portfolio.html'">
-                        <span class="text-neon font-mono text-sm font-bold uppercase tracking-widest text-center">+ de photos</span>
+            </div>
+        </section>
+
+        <!-- Nos Services Grid -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold uppercase text-textMain mb-4">Nos Services & Expertises</h2>
+                    <p class="text-textMuted max-w-2xl mx-auto">De l'urgence fuite à l'installation complète de votre nouvelle salle de bain, nous couvrons tous vos besoins en plomberie et chauffage.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-background rounded-2xl p-8 border border-borderline hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-primary text-3xl group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-droplet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Plomberie Générale</h3>
+                        <p class="text-textMuted mb-6">Installation, modification et mise aux normes de vos réseaux d'eau. Remplacement de robinetterie.</p>
+                        <a href="services.html" class="text-primary font-bold hover:text-primary-dark transition-colors">En savoir plus <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="bg-background rounded-2xl p-8 border border-borderline hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-primary text-3xl group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Chauffage</h3>
+                        <p class="text-textMuted mb-6">Entretien, dépannage et remplacement de chaudières gaz/fioul et chauffe-eau.</p>
+                        <a href="services.html" class="text-primary font-bold hover:text-primary-dark transition-colors">En savoir plus <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="bg-background rounded-2xl p-8 border border-borderline hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-primary text-3xl group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-snowflake"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Climatisation & PAC</h3>
+                        <p class="text-textMuted mb-6">Installation de pompes à chaleur air/air et air/eau. Améliorez votre confort thermique.</p>
+                        <a href="services.html" class="text-primary font-bold hover:text-primary-dark transition-colors">En savoir plus <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                    <!-- Service 4 (Urgence) -->
+                    <div class="bg-background rounded-2xl p-8 border border-emergency/30 shadow-[0_0_15px_rgba(234,88,12,0.1)] hover:shadow-xl transition-all hover:-translate-y-1 group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-emergency text-white text-xs font-bold px-3 py-1 rounded-bl-lg">24/7</div>
+                        <div class="bg-emergency/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-emergency text-3xl group-hover:bg-emergency group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Dépannage Urgence</h3>
+                        <p class="text-textMuted mb-6">Intervention rapide pour fuites, débouchage canalisations et pannes de chauffage.</p>
+                        <a href="tel:0606060606" class="text-emergency font-bold hover:text-emergency-dark transition-colors">Appeler maintenant <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="bg-background rounded-2xl p-8 border border-borderline hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-primary text-3xl group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-bath"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Salle de Bains</h3>
+                        <p class="text-textMuted mb-6">Création et rénovation complète clé en main. Pose de douches à l'italienne, baignoires.</p>
+                        <a href="services.html" class="text-primary font-bold hover:text-primary-dark transition-colors">En savoir plus <i class="fa-solid fa-arrow-right text-sm"></i></a>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="bg-background rounded-2xl p-8 border border-borderline hover:shadow-xl transition-all hover:-translate-y-1 group">
+                        <div class="bg-primary/10 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 text-primary text-3xl group-hover:bg-primary group-hover:text-white transition-colors">
+                            <i class="fa-solid fa-toilet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold uppercase text-textMain mb-3">Installation Sanitaire</h3>
+                        <p class="text-textMuted mb-6">Pose de WC (classiques, suspendus), lavabos, éviers, et raccordements divers.</p>
+                        <a href="services.html" class="text-primary font-bold hover:text-primary-dark transition-colors">En savoir plus <i class="fa-solid fa-arrow-right text-sm"></i></a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Preview: Avis (Mini Marquee) -->
-        <section class="border-b border-borderline bg-surface overflow-hidden py-12">
-            <div class="flex items-center justify-center mb-8 px-4 text-center">
-                <h2 class="text-2xl font-bold uppercase text-white mr-4">Ils nous font confiance</h2>
-                <div class="text-neon"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-            </div>
-            <div class="flex justify-center space-x-8 overflow-x-hidden font-mono text-sm text-gray-400 opacity-70 whitespace-nowrap">
-                <span>"Intervention ultra rapide" - Jean P.</span>
-                <span>•</span>
-                <span>"Artisan honnête et pro" - Marie L.</span>
-                <span>•</span>
-                <span>"Devis respecté à la lettre" - Thomas B.</span>
-                <span>•</span>
-                <span>"Travail impeccable" - Sophie V.</span>
-            </div>
-            <div class="mt-8 text-center">
-                <a href="reviews.html" class="inline-block border border-borderline text-white px-6 py-2 font-mono text-xs uppercase tracking-widest hover:border-white transition-colors">
-                    Lire tous les avis vérifiés >
+        <!-- Sub-section: Rénovation -->
+        <section class="py-16 bg-primary text-white">
+            <div class="max-w-7xl mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold uppercase mb-6">Nous vous accompagnons dans vos grands projets</h2>
+                <p class="text-lg max-w-3xl mx-auto mb-8 opacity-90">
+                    Vous rêvez d'une nouvelle salle de bain ou vous souhaitez moderniser toute votre installation de chauffage ? Notre équipe dédiée à la rénovation complète vous accompagne de A à Z : conseil, choix des matériaux, et réalisation soignée.
+                </p>
+                <a href="contact.html" class="inline-flex items-center justify-center bg-white text-primary px-8 py-4 font-bold rounded-xl hover:bg-slate-100 transition-colors shadow-lg">
+                    Parlez-nous de votre projet <i class="fa-solid fa-arrow-right ml-2"></i>
                 </a>
             </div>
         </section>
 
+        <!-- Zones d'intervention -->
+        <section class="py-20 bg-background">
+            <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                <div class="flex-1">
+                    <h2 class="text-3xl font-bold uppercase text-textMain mb-6">Nos Zones d'Intervention</h2>
+                    <p class="text-textMuted mb-8 text-lg">
+                        Basés à Compiègne, nous nous déplaçons rapidement dans un rayon de 30km dans le département de l'Oise pour vous garantir un service de proximité et une réactivité optimale.
+                    </p>
+                    <div class="flex flex-wrap gap-3 mb-8">
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-bold text-primary shadow-sm"><i class="fa-solid fa-location-dot mr-2"></i>Compiègne</span>
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-mono text-sm text-textMain shadow-sm">Margny-lès-Compiègne</span>
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-mono text-sm text-textMain shadow-sm">Venette</span>
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-mono text-sm text-textMain shadow-sm">Choisy-au-Bac</span>
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-mono text-sm text-textMain shadow-sm">Clairoix</span>
+                        <span class="bg-white border border-borderline px-4 py-2 rounded-lg font-mono text-sm text-textMain shadow-sm">Jaux</span>
+                        <span class="bg-slate-200 px-4 py-2 rounded-lg font-mono text-sm text-textMuted shadow-sm">+ Communes environnantes</span>
+                    </div>
+                    <a href="zones.html" class="text-primary font-bold hover:text-primary-dark transition-colors">Voir la carte détaillée <i class="fa-solid fa-arrow-right ml-1"></i></a>
+                </div>
+                <div class="w-full md:w-1/3 bg-slate-200 rounded-2xl h-64 flex items-center justify-center overflow-hidden relative shadow-inner">
+                    <!-- Placeholder for Map -->
+                    <div class="absolute inset-0 bg-blue-50 flex items-center justify-center">
+                         <i class="fa-solid fa-map-location-dot text-6xl text-primary/40"></i>
+                    </div>
+                    <div class="relative z-10 bg-white/90 backdrop-blur-sm p-4 rounded-xl shadow-lg text-center">
+                        <div class="font-bold text-textMain mb-1">Compiègne</div>
+                        <div class="text-xs font-mono text-primary">Rayon de 30km</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avis (Infinite Auto-scrolling Carousel) -->
+        <section class="py-20 bg-white border-y border-borderline overflow-hidden">
+             <div class="max-w-7xl mx-auto px-6 text-center mb-12">
+                <h2 class="text-3xl font-bold uppercase text-textMain mb-4">Ce que disent nos clients</h2>
+                <div class="text-yellow-400 text-xl flex justify-center gap-1">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-textMuted mt-4">Avis Google vérifiés</p>
+            </div>
+
+            <!-- CSS Marquee Container -->
+            <div class="marquee-container py-4">
+                <div class="marquee-content">
+                    <!-- Review Card 1 -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center font-bold text-primary">JP</div>
+                            <div>
+                                <div class="font-bold text-textMain">Jean P.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Intervention ultra rapide pour une fuite importante un dimanche. Le plombier a été très pro et a expliqué clairement le problème. Facture conforme au devis."</p>
+                    </div>
+                     <!-- Review Card 2 -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center font-bold text-green-600">ML</div>
+                            <div>
+                                <div class="font-bold text-textMain">Marie L.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Artisan honnête et compétent. Nous avons fait appel à eux pour rénover notre salle de bain, le résultat est magnifique. Je recommande les yeux fermés."</p>
+                    </div>
+                     <!-- Review Card 3 -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center font-bold text-purple-600">TB</div>
+                            <div>
+                                <div class="font-bold text-textMain">Thomas B.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Entretien de ma chaudière gaz réalisé avec sérieux. De bons conseils pour optimiser ma consommation. Un vrai professionnel."</p>
+                    </div>
+                    <!-- Review Card 4 -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center font-bold text-orange-600">SV</div>
+                            <div>
+                                <div class="font-bold text-textMain">Sophie V.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Installation de ma PAC air/eau. Équipe très polie, chantier laissé propre tous les soirs. Merci pour votre travail !"</p>
+                    </div>
+                    <!-- Review Card 5 -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center font-bold text-red-600">LR</div>
+                            <div>
+                                <div class="font-bold text-textMain">Lucas R.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Débouchage express de nos canalisations un jour férié. Efficace et tarif sans surprise. Top."</p>
+                    </div>
+
+                    <!-- Duplicated set for infinite loop illusion -->
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center font-bold text-primary">JP</div>
+                            <div>
+                                <div class="font-bold text-textMain">Jean P.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Intervention ultra rapide pour une fuite importante un dimanche. Le plombier a été très pro et a expliqué clairement le problème. Facture conforme au devis."</p>
+                    </div>
+                    <div class="bg-background border border-borderline p-6 rounded-xl shadow-sm min-w-[300px] max-w-[350px] inline-block whitespace-normal align-top">
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center font-bold text-green-600">ML</div>
+                            <div>
+                                <div class="font-bold text-textMain">Marie L.</div>
+                                <div class="text-yellow-400 text-xs"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-textMuted italic">"Artisan honnête et compétent. Nous avons fait appel à eux pour rénover notre salle de bain, le résultat est magnifique. Je recommande les yeux fermés."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8">
+                 <a href="reviews.html" class="inline-flex items-center justify-center border-2 border-primary text-primary px-6 py-2 font-bold rounded-lg hover:bg-primary hover:text-white transition-colors">
+                    Lire plus d'avis <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Nos Réalisations (Grid Gallery) -->
+        <section class="py-20 bg-background">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                    <div>
+                        <h2 class="text-3xl font-bold uppercase text-textMain mb-4">Nos Dernières Réalisations</h2>
+                        <p class="text-textMuted max-w-xl">Aperçu de la qualité de notre travail sur des chantiers récents à Compiègne.</p>
+                    </div>
+                    <a href="portfolio.html" class="inline-flex items-center justify-center bg-white border border-borderline text-textMain px-6 py-3 font-bold rounded-lg hover:bg-slate-50 transition-colors shadow-sm">
+                        Voir la galerie complète <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="col-span-2 row-span-2 relative group overflow-hidden rounded-2xl shadow-md h-[400px]">
+                        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=2069&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Salle de bain rénovée">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                            <div>
+                                <h4 class="text-white font-bold text-xl">Salle de Bain Complète</h4>
+                                <p class="text-slate-300 font-mono text-sm">Compiègne Centre</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl shadow-md h-[190px]">
+                        <img src="https://images.unsplash.com/photo-1542013936693-884638332954?q=80&w=2070&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Réseau Cuivre">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <h4 class="text-white font-bold text-sm">Réseau Cuivre Neuf</h4>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl shadow-md h-[190px]">
+                         <img src="https://plus.unsplash.com/premium_photo-1679943423706-570c6462f9a4?q=80&w=405&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Installation PAC">
+                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <h4 class="text-white font-bold text-sm">Pose de PAC</h4>
+                        </div>
+                    </div>
+                    <div class="relative group overflow-hidden rounded-2xl shadow-md h-[190px]">
+                        <img src="https://plus.unsplash.com/premium_photo-1750594940879-d2904faafce8?q=80&w=870&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="Pose Sanitaire">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <h4 class="text-white font-bold text-sm">Sanitaire Moderne</h4>
+                        </div>
+                    </div>
+                     <div class="relative group overflow-hidden rounded-2xl shadow-md h-[190px] bg-primary flex items-center justify-center cursor-pointer hover:bg-primary-dark transition-colors" onclick="window.location.href='portfolio.html'">
+                        <div class="text-center text-white">
+                             <i class="fa-solid fa-plus text-3xl mb-2"></i>
+                             <div class="font-bold uppercase text-sm">Voir plus</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Devis Form Section -->
+        <section class="py-20 bg-white border-t border-borderline">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-emergency/10 text-emergency font-bold px-3 py-1 rounded-full mb-6">
+                        <i class="fa-solid fa-bolt"></i> Réponse sous 24h
+                    </div>
+                    <h2 class="text-4xl font-bold uppercase text-textMain mb-6">Demander un Devis Gratuit</h2>
+                    <p class="text-textMuted mb-8 text-lg">
+                        Décrivez-nous votre projet pour obtenir une estimation précise et transparente. Que ce soit pour un dépannage ou une rénovation globale, nous sommes à votre écoute.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center text-primary text-xl flex-shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-textMain">Par téléphone</h4>
+                                <a href="tel:0606060606" class="text-lg font-mono text-textMuted hover:text-primary transition-colors">06 06 06 06 06</a>
+                                <p class="text-sm text-textMuted">Du Lundi au Dimanche - 24/7 pour les urgences</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-primary/10 w-12 h-12 rounded-full flex items-center justify-center text-primary text-xl flex-shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-textMain">Secteur d'intervention</h4>
+                                <p class="text-textMuted">Compiègne + 30km (Oise)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-background p-8 rounded-2xl border border-borderline shadow-lg">
+                    <form action="#" class="space-y-6">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-bold text-textMain mb-2">Nom *</label>
+                                <input type="text" class="w-full bg-white border border-borderline rounded-lg px-4 py-3 text-textMain focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold text-textMain mb-2">Téléphone *</label>
+                                <input type="tel" class="w-full bg-white border border-borderline rounded-lg px-4 py-3 text-textMain focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-textMain mb-2">Type de projet *</label>
+                            <div class="relative">
+                                <select class="w-full bg-white border border-borderline rounded-lg px-4 py-3 text-textMain appearance-none focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" required>
+                                    <option value="" disabled selected>Sélectionnez une option...</option>
+                                    <option value="depannage">Dépannage / Urgence</option>
+                                    <option value="installation">Installation Neuve</option>
+                                    <option value="renovation">Rénovation Complète (Salle de bain...)</option>
+                                    <option value="chauffage">Entretien / Panne Chauffage</option>
+                                    <option value="autre">Autre demande</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-textMuted">
+                                    <i class="fa-solid fa-chevron-down text-sm"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-bold text-textMain mb-2">Description du besoin</label>
+                            <textarea rows="4" class="w-full bg-white border border-borderline rounded-lg px-4 py-3 text-textMain focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Détaillez votre demande ici..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-primary text-white font-bold uppercase tracking-widest py-4 rounded-lg hover:bg-primary-dark transition-colors shadow-md">
+                            Envoyer ma demande
+                        </button>
+                        <p class="text-xs text-center text-textMuted mt-4">Vos données sont sécurisées. <a href="mentions-legales.html" class="underline hover:text-primary">Politique de confidentialité</a>.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
 
     </main>
 
 
-    <!-- Mobile Sticky Urgence Button -->
-    <div class="md:hidden fixed bottom-0 left-0 w-full z-50 border-t-2 border-borderline">
-        <a href="tel:0606060606" class="flex items-center justify-center w-full h-16 bg-neon text-white font-bold text-lg uppercase tracking-widest">
-            <i class="fa-solid fa-triangle-exclamation mr-3"></i> Urgence 24/7 - 06 06 06 06 06
+    <!-- Mobile Sticky Urgence Button (Crucial for CRO) -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full z-50">
+        <a href="tel:0606060606" class="flex items-center justify-center w-full h-16 bg-emergency text-white font-bold text-lg uppercase tracking-widest shadow-[0_-4px_10px_rgba(0,0,0,0.1)]">
+            <i class="fa-solid fa-triangle-exclamation mr-3 animate-pulse"></i> Urgence 24/7 - 06 06 06 06 06
         </a>
     </div>
 
     <!-- Footer -->
-    <footer class="bg-surface border-t border-borderline mt-auto pb-16 md:pb-0">
-        <div class="grid grid-cols-1 md:grid-cols-3 border-b border-borderline">
-            <!-- Address -->
-            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-neon">Siège Social</h3>
-                <p class="font-mono text-sm text-gray-400">Votre Plombier Compiègne<br>Z.I. de Compiègne<br>60200 Compiègne, France<br><br>Tél : <span class="text-white">06 06 06 06 06</span></p>
+    <footer class="bg-slate-900 text-slate-300 pt-16 pb-20 md:pb-8 mt-auto border-t-4 border-primary">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 border-b border-slate-700 pb-12">
+                <!-- Brand & Address -->
+                <div>
+                    <a href="index.html" class="text-2xl font-bold tracking-tighter uppercase text-white flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-wrench text-primary"></i> Votre Plombier
+                    </a>
+                    <p class="font-mono text-sm mb-4">
+                        <i class="fa-solid fa-location-dot w-5 text-primary"></i> Z.I. de Compiègne<br>
+                        <span class="ml-6">60200 Compiègne, France</span>
+                    </p>
+                    <p class="font-mono text-sm mb-6">
+                        <i class="fa-solid fa-phone w-5 text-primary"></i> <span class="text-white font-bold">06 06 06 06 06</span>
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-bold uppercase mb-6 text-white">Liens Rapides</h3>
+                    <ul class="space-y-3 font-mono text-sm">
+                        <li><a href="services.html" class="hover:text-primary transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs"></i> Nos Services</a></li>
+                        <li><a href="about.html" class="hover:text-primary transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs"></i> Qui sommes-nous</a></li>
+                        <li><a href="zones.html" class="hover:text-primary transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs"></i> Zones d'intervention</a></li>
+                        <li><a href="portfolio.html" class="hover:text-primary transition-colors flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs"></i> Nos Réalisations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Lead Capture -->
+                <div>
+                    <h3 class="text-xl font-bold uppercase mb-6 text-white">Restons Connectés</h3>
+                    <p class="text-sm mb-4">Inscrivez-vous pour recevoir nos conseils d'entretien pour votre plomberie.</p>
+                    <form action="#" class="flex rounded-lg overflow-hidden border border-slate-700 focus-within:border-primary transition-colors">
+                        <input type="email" placeholder="Votre email" class="bg-slate-800 text-white font-mono text-sm p-3 flex-1 outline-none w-full" required>
+                        <button type="submit" class="bg-primary text-white px-5 font-bold hover:bg-primary-dark transition-colors"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
             </div>
-            <!-- Lead Capture -->
-            <div class="p-8 border-b md:border-b-0 md:border-r border-borderline flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-white">Restons Connectés</h3>
-                <form action="#" class="flex border border-borderline w-full focus-within:border-neon transition-colors">
-                    <input type="email" placeholder="Votre email" class="bg-charcoal text-white font-mono text-sm p-3 flex-1 outline-none w-full" required>
-                    <button type="submit" class="bg-neon text-white px-4 font-bold uppercase text-sm hover:bg-white hover:text-neon transition-colors"><i class="fa-solid fa-arrow-right"></i></button>
-                </form>
+
+            <!-- Legal & Copyright -->
+            <div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 font-mono text-xs text-slate-500">
+                <div>&copy; 2026 Votre Plombier Compiègne. Tous droits réservés.</div>
+                <div class="flex gap-4">
+                    <a href="mentions-legales.html" class="hover:text-primary transition-colors">Mentions Légales & RGPD</a>
+                    <span>SIRET: 123 456 789 00012</span>
+                </div>
             </div>
-            <!-- Legal -->
-            <div class="p-8 flex flex-col justify-center">
-                <h3 class="text-xl font-bold uppercase mb-4 text-white">Légal</h3>
-                <ul class="font-mono text-sm space-y-2">
-                    <li><a href="mentions-legales.html" class="text-gray-400 hover:text-neon transition-colors">> Mentions Légales & RGPD</a></li>
-                    <li><span class="text-gray-500">> SIRET: 123 456 789 00012</span></li>
-                    <li><span class="text-gray-500">> Assurance RC Pro & Décennale incluse</span></li>
-                </ul>
-            </div>
-        </div>
-        <div class="p-4 text-center font-mono text-xs text-gray-500">
-            &copy; 2026 Votre Plombier. Tactile Brutalism Design.
         </div>
     </footer>
+
+    <!-- GDPR Cookie Consent Banner (Placeholder) -->
+    <div id="cookie-banner" class="fixed bottom-0 md:bottom-4 left-0 md:left-4 right-0 md:right-auto md:max-w-md bg-white border border-borderline p-6 shadow-2xl z-40 rounded-t-xl md:rounded-xl mb-16 md:mb-0">
+        <h4 class="font-bold text-textMain mb-2 flex items-center gap-2"><i class="fa-solid fa-cookie-bite text-primary"></i> Gestion des cookies</h4>
+        <p class="text-sm text-textMuted mb-4">Nous utilisons des cookies pour améliorer votre expérience et mesurer l'audience de notre site local.</p>
+        <div class="flex gap-3">
+            <button onclick="document.getElementById('cookie-banner').style.display='none'" class="flex-1 bg-primary text-white text-sm font-bold py-2 rounded-lg hover:bg-primary-dark transition-colors">Accepter</button>
+            <button onclick="document.getElementById('cookie-banner').style.display='none'" class="flex-1 bg-slate-100 text-textMain text-sm font-bold py-2 rounded-lg hover:bg-slate-200 transition-colors">Refuser</button>
+        </div>
+    </div>
 
 </body>
 </html>
